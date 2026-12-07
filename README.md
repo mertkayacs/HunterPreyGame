@@ -35,6 +35,10 @@
 
 Hunter Prey Game is a small survival game in Java Swing with no framework. You steer a red square while five green circles drift around the board in random directions, and the window title counts the seconds you stay alive. When a hunter touches you, the title shows how long you lived and the window closes after ten seconds. The game waits on a thread between steps and does not use intersects().
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/HunterPreyGame/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/HunterPreyGame" alt="Avatars of the people who contributed to Hunter Prey Game"></a>
+</p>
+
 ---
 
 ## Why Hunter Prey Game
